@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sagaranalysis"
+version = "0.2.1"
+authors = [
+    { name = "Sagar", email = "sagarmohite4895@gmail.com" }
+]
+description = "A production-ready Python library for one-line data cleaning, EDA, and beautiful HTML reporting."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "pandas>=1.3.0",
+    "numpy>=1.20.0",
+    "matplotlib>=3.4.0",
+    "seaborn>=0.11.0",
+    "jinja2>=3.0.0",
+    "scipy>=1.7.0",
+    "rich>=12.0.0",
+    "pyfiglet>=1.0.0",
+    "rich-gradient>=0.3.0",
+    "halo>=0.0.31"
+]
+
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black",
+    "ruff"
+]
